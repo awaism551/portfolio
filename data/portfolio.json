@@ -9,7 +9,7 @@
     "roles": [
       "Software Engineer",
       "Full Stack Architect",
-      "Senior Web Developer",
+      "Senior Web Consultant",
       "Sr AI Engineer"
     ],
     "socials": [
@@ -188,10 +188,20 @@
 
   "experience": [
     {
+      "company": "Resilience Technologies WLL",
+      "role": "Senior Software Engineer",
+      "location":"Doha, Qatar",
+      "period":"July 2026 – present",
+      "tags": ["Azure", "Management Systems", "Business Continuity", "Readiness Platforms", "Qatar Chamber of Commerce", "Ministry of Public Health"],
+      "highlights": [
+        "We are developing amazing Management Systems and Readiness Platforms for Qatar Chamber of Commerce and Minstry of Public Health here in QATAR, Stay Tuned! Many updates to Come"
+      ]
+    },
+    {
       "company": "Qatar Museums | Memberships Portal",
-      "role": "Senior Web Developer",
+      "role": "Senior Web Consultant",
       "location": "Doha, Qatar",
-      "period": "Sep 2025 – Mar 2026",
+      "period": "Sep 2025 – June 2026",
       "tags": ["Next.js", "NestJS", "Hasura GraphQL", "Azure PostgreSQL", "Azure Data Factory", "QNB Payments", "MS Foundry IQ", "pgvector", "AI Chatbot"],
       "highlights": [
         "Led architecture and delivery of a centralized Memberships Platform for QC+ and Qatar Museums, migrating 100K+ members from legacy systems using Azure Data Factory and fully digitizing corporate, individual, and event-based memberships.",
