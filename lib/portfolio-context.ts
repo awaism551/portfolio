@@ -48,7 +48,6 @@ ${highlights}`;
 # Personal
 Name: ${personal.name}
 Email: ${personal.email}
-Phone: ${personal.phone}
 Location: ${personal.location}
 Availability: ${personal.availabilityLabel}
 Summary: ${personal.description}

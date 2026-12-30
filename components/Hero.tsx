@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { MapPin, Mail, Phone, GitFork, Link, ExternalLink, ChevronDown } from "lucide-react";
+import { MapPin, Mail, GitFork, Link, ExternalLink, ChevronDown } from "lucide-react";
 import portfolio from "@/data/portfolio.json";
 
 const { personal } = portfolio;
@@ -90,10 +90,6 @@ export default function Hero() {
           <span className="flex items-center gap-1">
             <MapPin className="w-4 h-4" style={{ color: "var(--accent)" }} />
             {personal.location}
-          </span>
-          <span className="flex items-center gap-1">
-            <Phone className="w-4 h-4" style={{ color: "var(--accent)" }} />
-            {personal.phone}
           </span>
           <span className="flex items-center gap-1">
             <Mail className="w-4 h-4" style={{ color: "var(--accent)" }} />

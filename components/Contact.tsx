@@ -1,4 +1,4 @@
-import { Mail, Phone, MapPin, GitFork, Link, ExternalLink, Send, PlayCircle } from "lucide-react";
+import { Mail, MapPin, GitFork, Link, ExternalLink, Send, PlayCircle } from "lucide-react";
 import portfolio from "@/data/portfolio.json";
 
 const { personal, contact } = portfolio;
@@ -9,7 +9,6 @@ const iconMap: Record<string, React.ElementType> = {
 
 const contactInfo = [
   { icon: Mail,    label: "Email",    value: personal.email,    href: `mailto:${personal.email}`,   color: "#6366f1" },
-  { icon: Phone,   label: "Phone",    value: personal.phone,    href: `tel:${personal.phone.replace(/\s/g, "")}`, color: "#06b6d4" },
   { icon: MapPin,  label: "Location", value: personal.location, href: "#",                          color: "#f59e0b" },
 ];
 
